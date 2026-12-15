@@ -1,0 +1,39 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/HP/Documents/soc/Nios/CustomIP_qsys/testbench/mentor
+vBK7aFcdpm8eNJsvm8AEuDXk4oaC7wTsakapk74RXANM=
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1797321620
+!i10b 0
+!s100 7W^P^dk<XQC96Fi]hJZ>K2
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+I:5?>aN6kNkE=;<]OJ8kDJ3
+VDg1SIo80bB@j0V0VzS_@n1
+!i119 1
+!i8a 810884048
+S1
+R0
+w1797321620
+8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_timer_msip.sv
+F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_timer_msip.sv
+!i122 0
+L0 12 1
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797321620.000000
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_timer_msip.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_timer_msip.sv|-L|altera_common_sv_packages|-work|timer_module|
+!i113 1
+o-sv -L altera_common_sv_packages -work timer_module
+tCvgOpt 0
+n6c84a50

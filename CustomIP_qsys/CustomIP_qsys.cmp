@@ -1,0 +1,7 @@
+	component CustomIP_qsys is
+		port (
+			clk_clk       : in  std_logic                    := 'X'; -- clk
+			ledout_ledout : out std_logic_vector(9 downto 0)         -- ledout
+		);
+	end component CustomIP_qsys;
+

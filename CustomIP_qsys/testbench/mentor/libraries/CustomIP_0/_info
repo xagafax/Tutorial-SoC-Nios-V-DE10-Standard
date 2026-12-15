@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/HP/Documents/soc/Nios/CustomIP_qsys/testbench/mentor
+vCustomIP
+!s110 1797321626
+!i10b 1
+!s100 kaQ6F:G642h`zae0nbRnY2
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+I:<B=<I6;DJUfDBFB<:`ZC0
+VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797321270
+8./../CustomIP_qsys_tb/simulation/submodules/CustomIP.v
+F./../CustomIP_qsys_tb/simulation/submodules/CustomIP.v
+!i122 0
+L0 1 32
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797321626.000000
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/CustomIP.v|
+!s90 -reportprogress|300|./../CustomIP_qsys_tb/simulation/submodules/CustomIP.v|-work|CustomIP_0|
+!i113 1
+o-work CustomIP_0
+tCvgOpt 0
+n@custom@i@p

@@ -1,0 +1,417 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/HP/Documents/soc/Nios/CustomIP_qsys/testbench/mentor
+valtera_avalon_st_clock_crosser
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1797321620
+!i10b 1
+!s100 476Yl:^mSkJdARD;NF_E[2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ialc`CS`LI=1ohl4A6Pk=h0
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1797321278
+8./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_clock_crosser.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_clock_crosser.v
+!i122 9
+L0 22 120
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1797321620.000000
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_clock_crosser.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_clock_crosser.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+Z8 o-sv -L altera_common_sv_packages -work dbg_mod
+Z9 tCvgOpt 0
+valtera_avalon_st_handshake_clock_crosser
+R1
+R2
+!i10b 1
+!s100 _5PA:oBWgZUo1^P7;lCHJ2
+R3
+IENW52>ETAcbhYdP8@9B>U1
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_handshake_clock_crosser.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_handshake_clock_crosser.v
+!i122 10
+L0 24 195
+R6
+r1
+!s85 0
+31
+R7
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_handshake_clock_crosser.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_handshake_clock_crosser.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+valtera_avalon_st_pipeline_base
+R1
+R2
+!i10b 1
+!s100 cGCeQ81QUBhXX?C>8;47E2
+R3
+I]OC`PJ;97P;9Z]eLM6]n13
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_base.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_base.v
+!i122 11
+L0 22 118
+R6
+r1
+!s85 0
+31
+R7
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_base.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_base.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+valtera_avalon_st_pipeline_stage
+R1
+R2
+!i10b 1
+!s100 P0Tn6inUZG>=8TYCUDfMb0
+R3
+Id1ciioTJdSMG31m=A1mbP3
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_stage.sv
+F./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_stage.sv
+!i122 12
+L0 22 143
+R6
+r1
+!s85 0
+31
+R7
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_stage.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_avalon_st_pipeline_stage.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+valtera_std_synchronizer
+R1
+R2
+!i10b 1
+!s100 BV7LHB[QHo4BFdZ@PCIIE0
+R3
+IP1_:CeNLIR@f=lfe^][=g2
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer.v
+!i122 8
+L0 37 120
+R6
+r1
+!s85 0
+31
+Z10 !s108 1797321619.000000
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+valtera_std_synchronizer_bundle
+R1
+Z11 !s110 1797321619
+!i10b 1
+!s100 Cc6:6K1ZR^kn[UY_3MCF41
+R3
+Im5jHT6PDPVBDJHBPTW?Hi0
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_bundle.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_bundle.v
+!i122 6
+L0 32 29
+R6
+r1
+!s85 0
+31
+R10
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_bundle.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_bundle.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+valtera_std_synchronizer_nocut
+R1
+R11
+!i10b 1
+!s100 a`>Qf`NT9c1Zco?_=CGPV1
+R3
+I09nPaPJ>E3HLQcI3R<a0z0
+R4
+S1
+R0
+R5
+8./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_nocut.v
+F./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_nocut.v
+!i122 7
+L0 44 149
+R6
+r1
+!s85 0
+31
+R10
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_nocut.v|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/altera_std_synchronizer_nocut.v|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+vszcGH5Q3WXp9iIeh0ZfxFiqkGPtzjmaBziOy88eYb5c=
+R1
+Z12 DXx4 work 12 niosv_dm_def 0 22 @`iWK5o7AT8]J8a51akN^2
+R11
+!i10b 0
+!s100 cf0?dJCoZi4c_Fm<gMNQ22
+R3
+IEWMn>e<2eNML[W9=5i@bG1
+R4
+!i119 1
+!i8a 271933536
+S1
+R0
+Z13 w1797321619
+8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_module.sv
+F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_module.sv
+!i122 4
+Z14 L0 12 1
+R6
+r1
+!s85 0
+31
+R10
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_module.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_module.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+n8de4b35
+v6X9il1U8VDBDlXGoOZKKlw==
+R1
+R11
+!i10b 0
+!s100 GBLUCc?E61eRL84Hz@zJ`0
+R3
+I>Ch]1IlKMmB_Cf;a1XVdo1
+R4
+!i119 1
+!i8a 1517364256
+S1
+R0
+R13
+8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_rom.sv
+F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_rom.sv
+!i122 5
+R14
+R6
+r1
+!s85 0
+31
+R10
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_rom.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_debug_rom.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+nf1148ed
+XV8QMYTeIdVf8j+u1t3OzlQ==
+R1
+R11
+!i10b 0
+!s100 h20`i?@7^^H>I0<lfl3lR2
+R3
+I@`iWK5o7AT8]J8a51akN^2
+V@`iWK5o7AT8]J8a51akN^2
+!i119 1
+!i8a 1898786736
+S1
+R0
+R13
+8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_def.sv
+F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_def.sv
+!i122 0
+Z15 L0 12 0
+R6
+r1
+!s85 0
+31
+!s108 1797321618.000000
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_def.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_def.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+n3033076
+vQB/wI6phB+Og8tsgFYLKBhH+3bm8Hha77fOczdycMno=
+R1
+R12
+DXx4 work 24 niosv_dm_jtag2mm_sv_unit 0 22 n33LEWQ_eeIZJP9=m:VJ62
+R11
+R4
+r1
+!s85 0
+!i10b 0
+!s100 ^V6b]6Y1:8]P>ZWmj5Uoh3
+I]nWG>k5Ggi`BAKkZLD3=:1
+!i119 1
+!i8a 1178588912
+!s105 niosv_dm_jtag2mm_sv_unit
+S1
+R0
+R13
+Z16 8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_jtag2mm.sv
+Z17 F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_jtag2mm.sv
+!i122 2
+R14
+R6
+31
+R10
+Z18 !s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_jtag2mm.sv|
+Z19 !s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_jtag2mm.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+nb64ac7d
+XV2y/JrfywC3iJqNBWEU7OqIgQMxWhoYWW8aqhZJ4Zj8=
+R1
+R12
+R11
+Vn33LEWQ_eeIZJP9=m:VJ62
+r1
+!s85 0
+!i10b 0
+!s100 4SHoA6E;`]dez5M`VS7iC3
+In33LEWQ_eeIZJP9=m:VJ62
+!i103 1
+!i119 1
+!i8a 1072090080
+S1
+R0
+R5
+R16
+R17
+!i122 2
+R15
+R6
+31
+R10
+R18
+R19
+!i113 1
+R8
+R9
+ne2a4f04
+vfFiG0bEer2a81bIUVZqRTA==
+R1
+R12
+DXx4 work 20 niosv_dm_top_sv_unit 0 22 OUCeZFzbeD>H7XWC6T8XH1
+R11
+R4
+r1
+!s85 0
+!i10b 0
+!s100 f]M<l@2Be_W:`@LL`_m3j3
+ITCO02gd9T8M4=ZJ8^79Y;2
+!i119 1
+!i8a 715550832
+!s105 niosv_dm_top_sv_unit
+S1
+R0
+R13
+Z20 8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_top.sv
+Z21 F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_top.sv
+!i122 3
+R14
+R6
+31
+R10
+Z22 !s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_top.sv|
+Z23 !s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_dm_top.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+n30301a0
+XWMFYQY4VRd2X1KfYpDz7wqgehx6GzbMdEsdmMjwfIOc=
+R1
+R12
+R11
+VOUCeZFzbeD>H7XWC6T8XH1
+r1
+!s85 0
+!i10b 0
+!s100 7MYfA^Y]i1j=M:mT>BXR;1
+IOUCeZFzbeD>H7XWC6T8XH1
+!i103 1
+!i119 1
+!i8a 463461664
+S1
+R0
+R5
+R20
+R21
+!i122 3
+R15
+R6
+31
+R10
+R22
+R23
+!i113 1
+R8
+R9
+n9c72464
+vfISPNhWQVPPCLrTRZZqaHQ==
+R1
+R11
+!i10b 0
+!s100 CoAH8O6_]`aMc2ilnZ1QM1
+R3
+IgEb5=nZKAfC4oYePj>^=F1
+R4
+!i119 1
+!i8a 549088896
+S1
+R0
+R13
+8./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_ram.sv
+F./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_ram.sv
+!i122 1
+R14
+R6
+r1
+!s85 0
+31
+R10
+!s107 ./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_ram.sv|
+!s90 -reportprogress|300|-sv|./../CustomIP_qsys_tb/simulation/submodules/mentor/niosv_ram.sv|-L|altera_common_sv_packages|-work|dbg_mod|
+!i113 1
+R8
+R9
+n6ac1d7d
